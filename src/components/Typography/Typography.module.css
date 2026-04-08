@@ -1,0 +1,22 @@
+.h1{
+    color: var(--neutral-text);
+    margin: 0;
+    font-weight: 700;
+    font-size: 31px;
+    line-height: 120%;
+    padding: 20px;
+    left: -20px;
+    position: relative;
+}
+
+.h2{
+    color: var(--neutral-text);
+    margin: 0;
+}
+
+.p{
+    color: var(--neutral-text);
+    margin: 0;
+    font-size: 16px;
+    line-height: 120%;
+}

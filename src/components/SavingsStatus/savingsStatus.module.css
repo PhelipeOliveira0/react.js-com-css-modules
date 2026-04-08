@@ -1,0 +1,17 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 96%;
+    padding:20px
+}
+
+.text{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    color: var(--secondary-income);
+    gap: 8px;
+    font-size: 20px;
+    line-height: 125%;
+}

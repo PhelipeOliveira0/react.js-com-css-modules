@@ -1,0 +1,16 @@
+.banks{
+    display: flex;
+    gap: 200px;
+    font-size: 15px;
+
+}
+
+.banks p{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.title{
+    font-weight: 700;
+}
